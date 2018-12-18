@@ -1,10 +1,10 @@
-Welcome to the vklogger wiki!
+# Welcome to the vklogger wiki!
 
 The intention is to recreate the functionality of the existing vklogger.com site. The look/feel of it initially will be similar but the code behind it will be fresh.
 
-Functions:
-1. Forum
+## Functions:
+### 1. Forum
 This is a vanilla PHPBB board kept to the current stable distribution. Adam is yet to identify if any mods or styles have been added.
-2. Logger
+### 2. Logger
 This contains 4 separate pages being 23cm & above, 2m & 70cm, 6m, LF-MF-HF. The look & feel of the four pages are similar so a page framework could be implemented.
 Within each page is 6 sections. The top half is a chat function. The bottom half has a logging function & display with whois online & scrolling forum activity subject status with a dx path and path search function on the right..
