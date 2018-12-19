@@ -10,3 +10,10 @@ This is in the lower portion of the page showing the last n spots (UTC, from, to
 ### 3. Logger
 This contains 4 separate pages being 23cm & above, 2m & 70cm, 6m, LF-MF-HF. The look & feel of the four pages are similar so a page framework could be implemented.
 Within each page is 6 sections. The top half is a chat function. The bottom half has a logging function & display with whois online & scrolling forum activity subject status with a dx path and path search function on the right..
+
+Current overall layout:
++---------------------------------------------------------------------------------+
+|   Title line                                                                    |
++---------------------------------------------------------------------------------+
+|   Chat menu                                                                     |
++---------------------------------------------------------------------------------+
